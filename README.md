@@ -22,7 +22,7 @@ Sistem, Ubuntu (IDS/IPS sunucusu) ve Kali Linux (saldırgan makine) sanal makine
 
 # 2. Sistem Mimarisi
 
-Sistem üç katmandan oluşmaktadır:
+Sistem iki katmandan oluşmaktadır:
 
 ```text
 Paket Yakalama (Scapy)
@@ -76,8 +76,6 @@ Kural motorunun yakalayamadığı, istatistiksel olarak anormal olan trafiği te
 * Flow Packets/s
 * Flow Bytes/s
 * Fwd URG Flags
-
-## 2.3 Katman 3 — Engelleme
 
 Tehdit tespit edilen IP adresleri iptables INPUT zincirine DROP kuralı olarak eklenir ve `ips_actions.log` dosyasına kaydedilir.
 
