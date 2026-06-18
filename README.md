@@ -1,4 +1,4 @@
-# Gerçek Zamanlı Hibrit Saldırı Tespit ve Engelleme Sistemi (IDS/IPS)
+# Network Anomali Tespit Sistemi
 
 ## Kural Tabanlı ve Makine Öğrenmesi Destekli Hibrit Yaklaşım
 
